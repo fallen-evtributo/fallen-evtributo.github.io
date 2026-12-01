@@ -14,6 +14,8 @@
     <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/favicon-192.png">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
     <link rel="stylesheet" href="src/css/main.css">
+    <link rel="preload" as="image" href="assets/images/hero-banda-800.webp" type="image/webp" media="(max-width: 47.99rem)">
+    <link rel="preload" as="image" href="assets/images/hero-banda-1600.webp" type="image/webp" media="(min-width: 48rem)">
     <script src="src/js/theme-loader.js" defer></script>
     <script src="src/js/main.js" defer></script>
     <script src="src/js/content.js" defer></script>
@@ -67,10 +69,12 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-        <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+        <section class="hero hero--photo" id="inicio" aria-labelledby="titulo-inicio">
             <div class="container hero__inner">
                 <p class="hero__eyebrow" data-hero-eyebrow>Brasília, DF · Banda tributo · Rock alternativo · Rock gótico</p>
-                <h1 id="titulo-inicio" data-band-name>Fallen Evanescence Tributo</h1>
+                <h1 id="titulo-inicio" class="hero__logo">
+                    <img src="assets/images/logo-hero.png" width="800" height="320" alt="Fallen Evanescence Tributo" fetchpriority="high">
+                </h1>
                 <p class="hero__tagline" data-band-tagline>A essência do Evanescence em Brasília.</p>
                 <p data-hero-lead>O peso das guitarras, a intensidade dos vocais e as atmosferas sombrias que marcaram gerações.</p>
                 <div class="hero__actions">

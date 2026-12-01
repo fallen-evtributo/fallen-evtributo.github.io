@@ -89,6 +89,55 @@
   margin-top: var(--space-sm);
 }
 
+/* ==========================================================================
+   Hero com foto da banda (página inicial)
+   Sobreposição escura garante a leitura do texto; versão menor no celular.
+   ========================================================================== */
+.hero.hero--photo {
+  --hero-overlay:
+    linear-gradient(180deg, rgba(5, 7, 13, 0.55) 0%, rgba(5, 7, 13, 0.62) 55%, var(--color-bg) 100%),
+    radial-gradient(ellipse at center, rgba(5, 7, 13, 0.35), rgba(5, 7, 13, 0.7));
+  background-color: var(--color-bg);
+  background-image: var(--hero-overlay), url("../../assets/images/hero-banda-800.jpg");
+  background-image: var(--hero-overlay), image-set(
+    url("../../assets/images/hero-banda-800.webp") type("image/webp"),
+    url("../../assets/images/hero-banda-800.jpg") type("image/jpeg")
+  );
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 48rem) {
+  .hero.hero--photo {
+    background-image: var(--hero-overlay), url("../../assets/images/hero-banda-1600.jpg");
+    background-image: var(--hero-overlay), image-set(
+      url("../../assets/images/hero-banda-1600.webp") type("image/webp"),
+      url("../../assets/images/hero-banda-1600.jpg") type("image/jpeg")
+    );
+    background-position: center 30%;
+  }
+}
+
+.hero--photo .hero__inner > p,
+.hero--photo .hero__eyebrow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 18px rgba(0, 0, 0, 0.6);
+}
+
+.hero__logo {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 0;
+  line-height: 0;
+}
+
+.hero__logo img {
+  width: min(100%, 34rem);
+  height: auto;
+  filter: drop-shadow(0 0 22px rgba(74, 144, 195, 0.35));
+}
+
 /* Grids de conteúdo */
 .grid {
   display: grid;
