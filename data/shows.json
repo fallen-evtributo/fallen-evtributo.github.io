@@ -1,6 +1,35 @@
 {
   "shows": [
     {
+      "id": "show-2026-12-05-toinhas-goth-night",
+      "title": "Toinhas Goth Night – O Ritual das Sombras",
+      "date": "2026-12-05",
+      "startTime": "20:00",
+      "venue": "Toinha Rock Pub",
+      "address": "QN 208 - Samambaia Norte",
+      "city": "Samambaia",
+      "state": "DF",
+      "country": "BR",
+      "description": "Noite gótica com shows de 5 Generais e Fallen (Tributo Evanescence), discotecagem de DJ Dark Vírus e performance de dança de Aysel Dunya. Ingresso promocional pelo WhatsApp (61) 98616-5097.",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Toinha+Rock+Pub+QN+208+Samambaia+Norte+DF",
+      "ticketUrl": "https://wa.me/5561986165097",
+      "status": "confirmed"
+    },
+    {
+      "id": "show-2026-12-04-seven-keys-to-heaven-night",
+      "title": "Seven Keys to Heaven Night",
+      "date": "2026-12-04",
+      "startTime": "20:00",
+      "venue": "Oldschool Rock Bar",
+      "address": "QNJ 18, Taguatinga Norte",
+      "city": "Taguatinga Norte",
+      "state": "DF",
+      "country": "BR",
+      "description": "Noite de rock e metal com Pumpkins (tributo Helloween), Fallen (tributo Evanescence) e GOD REBEL-DJ (new metal, rock anos 90 e 00 e Bailão do Rock). Ingressos a R$ 15,00, à venda na entrada do evento.",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oldschool+Rock+Bar+QNJ+18+Taguatinga+Norte+DF",
+      "status": "confirmed"
+    },
+    {
       "id": "show-2026-05-30-retorno",
       "title": "Retorno aos palcos",
       "date": "2026-05-30",
