@@ -24,8 +24,8 @@
     { "name": "Cod Rebel", "role": "DJ, samples e elementos eletrônicos" }
   ],
   "musicalIdentity": "A identidade musical da Fallen é construída a partir dos contrastes presentes na obra do Evanescence. Guitarras distorcidas, linhas de baixo, bateria intensa e vocais expressivos se encontram com atmosferas eletrônicas, elementos orquestrais e melodias marcantes.",
-  "logo": null,
-  "logoAlt": "",
+  "logo": "assets/icons/logo-header.png",
+  "logoAlt": "Logo da Fallen Evanescence Tributo",
   "photo": null,
   "photoAlt": ""
 }

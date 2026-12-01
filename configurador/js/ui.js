@@ -397,7 +397,7 @@
     return upcoming[0] || null;
   };
 
-  const BRAND_MARK = `<img class="brand__img" src="../assets/icons/logo.png" alt="">`;
+  const BRAND_MARK = `<img class="brand__img" src="../assets/icons/logo-header.png" alt="">`;
 
   /* Réplica do DOM gerado por src/components/show-card.js (mesmas classes). */
   const previewShowCard = (show) => {
