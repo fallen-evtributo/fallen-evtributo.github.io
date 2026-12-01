@@ -1,0 +1,389 @@
+/* ==========================================================================
+   Fallen — links.css — página de link na bio (links.html)
+
+   Coluna única, pensada para o celular (abre a partir do Instagram).
+   Usa os tokens do Core e do tema ativo; nada de cor fixa fora deles,
+   exceto os brilhos do guia visual.
+   ========================================================================== */
+
+.bio {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bio__main {
+  width: 100%;
+  max-width: 30rem;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* Cabeçalho: logo com halo elétrico discreto */
+.bio__header {
+  text-align: center;
+}
+
+.bio__logo {
+  display: block;
+  width: min(100%, 18rem);
+  margin-inline: auto;
+}
+
+.bio__logo img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 22px rgba(12, 108, 244, 0.35));
+}
+
+.bio__tagline {
+  margin: var(--space-xs) auto 0;
+  max-width: none;
+  color: var(--color-silver, var(--color-text-muted));
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Links principais */
+.bio__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.bio-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 3.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border-soft, var(--color-border));
+  border-radius: var(--radius-md);
+  background: var(--gradient-surface, var(--color-surface));
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.bio-link:visited {
+  color: var(--color-text);
+}
+
+.bio-link:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent-hover);
+  box-shadow: 0 0 18px var(--glow-accent);
+  transform: translateY(-2px);
+}
+
+.bio-link--primary {
+  border-color: transparent;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.bio-link--primary:visited,
+.bio-link--primary:hover {
+  color: var(--color-on-accent);
+}
+
+.bio-link--primary:hover {
+  background: var(--color-accent-hover);
+}
+
+.bio-link__icon {
+  flex-shrink: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.bio-link__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.bio-link__label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.bio-link__hint {
+  font-size: 0.875rem;
+  opacity: 0.82;
+}
+
+/* Seções */
+.bio-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.bio-section__title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+/* Fio prateado depois do título, como no divisor do guia */
+.bio-section__title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(154, 177, 218, 0.35), transparent);
+}
+
+.bio-section__cta {
+  align-self: stretch;
+  justify-content: center;
+}
+
+/* Shows do mês */
+.bio-shows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bio-shows:empty {
+  display: none;
+}
+
+.bio-shows__status {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.bio-shows__status[hidden] {
+  display: none;
+}
+
+.bio-show {
+  display: flex;
+  gap: var(--space-sm);
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--color-border-soft, var(--color-border));
+  border-radius: var(--radius-md);
+  background: var(--gradient-surface, var(--color-surface));
+}
+
+.bio-show--past {
+  opacity: 0.6;
+}
+
+.bio-show__date {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  padding-right: var(--space-sm);
+  border-right: 1px solid var(--color-border-soft, var(--color-border));
+  line-height: 1;
+}
+
+.bio-show__day {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-silver-light, var(--color-text));
+}
+
+.bio-show__weekday {
+  margin-top: 0.3rem;
+  color: var(--color-silver, var(--color-text-muted));
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bio-show__body {
+  min-width: 0;
+}
+
+.bio-show__title {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.25;
+}
+
+.bio-show__meta,
+.bio-show__tag,
+.bio-show__actions {
+  margin: 0.3rem 0 0;
+  max-width: none;
+  font-size: 0.875rem;
+}
+
+.bio-show__meta {
+  color: var(--color-text-muted);
+}
+
+.bio-show__tag {
+  color: var(--color-silver, var(--color-text-muted));
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bio-show__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  font-weight: 500;
+}
+
+/* Patrocinador: destaque maior que os parceiros */
+.sponsor {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(18rem 10rem at 0% 50%, var(--glow-accent), transparent 70%),
+    var(--gradient-surface, var(--color-surface));
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.sponsor:visited,
+.sponsor:hover {
+  color: var(--color-text);
+}
+
+.sponsor:hover {
+  border-color: var(--color-accent-hover);
+  box-shadow: 0 0 18px var(--glow-accent);
+}
+
+.sponsor__logo {
+  flex-shrink: 0;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--color-border-soft, var(--color-border));
+}
+
+.sponsor__text,
+.partner {
+  display: flex;
+  flex-direction: column;
+}
+
+.sponsor__name {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-silver-light, var(--color-text));
+}
+
+.sponsor__handle,
+.partner__handle {
+  color: var(--color-accent-2);
+  font-size: 0.875rem;
+}
+
+/* Parceiros: grade de 2 colunas */
+.partners {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner {
+  align-items: center;
+  height: 100%;
+  padding: var(--space-md) var(--space-xs);
+  border: 1px solid var(--color-border-soft, var(--color-border));
+  border-radius: var(--radius-md);
+  background: var(--gradient-surface, var(--color-surface));
+  color: var(--color-text);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.partner:visited,
+.partner:hover {
+  color: var(--color-text);
+}
+
+.partner:hover {
+  border-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+}
+
+.partner__logo {
+  width: 4.5rem;
+  height: 4.5rem;
+  margin-bottom: var(--space-xs);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--color-border-soft, var(--color-border));
+}
+
+.partner__name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.partner__handle {
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+/* Rodapé */
+.bio__footer {
+  margin-top: auto;
+  padding: var(--space-md) var(--space-md) var(--space-xl);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.bio__footer p {
+  margin: 0.25rem auto;
+  max-width: none;
+}
+
+@media (min-width: 40rem) {
+  .bio__main {
+    padding-top: var(--space-2xl);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-link,
+  .partner {
+    transition: none;
+  }
+
+  .bio-link:hover,
+  .partner:hover {
+    transform: none;
+  }
+}
