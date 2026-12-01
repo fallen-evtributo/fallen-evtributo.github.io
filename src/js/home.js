@@ -46,7 +46,7 @@
       logoImg.src = band.logo;
       logoImg.alt = band.logoAlt ?? "";
       logoImg.hidden = false;
-      logoFallback.hidden = true;
+      logoFallback.setAttribute("hidden", ""); /* SVG não reflete a propriedade .hidden */
     }
 
     /* Sobre */

@@ -20,8 +20,10 @@
     "src/js/agenda.js", "src/js/theme-loader.js",
     "src/js/sources/local.js", "src/js/sources/google-icalendar.js",
     "src/components/show-card.js",
-    "assets/icons/favcon.png",
-    "assets/icons/logo.png"
+    "assets/icons/favicon-32.png",
+    "assets/icons/favicon-192.png",
+    "assets/icons/apple-touch-icon.png",
+    "assets/icons/logo-header.png"
   ];
 
   /* Sanitiza um nome de arquivo: apenas [A-Za-z0-9._-], sem paths. */

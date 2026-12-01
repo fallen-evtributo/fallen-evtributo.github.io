@@ -42,6 +42,15 @@
       const band = await loadJSON("data/band.json");
       setTextAll("[data-band-name]", band.name);
       setTextAll("[data-page-eyebrow]", `Agenda · ${band.city}, ${band.state} · ${band.genre}`);
+
+      const logoImg = document.querySelector("[data-logo-img]");
+      const logoFallback = document.querySelector("[data-logo-fallback]");
+      if (logoImg && logoFallback && band.logo) {
+        logoImg.src = band.logo;
+        logoImg.alt = band.logoAlt ?? "";
+        logoImg.hidden = false;
+        logoFallback.setAttribute("hidden", ""); /* SVG não reflete a propriedade .hidden */
+      }
     } catch (error) {
       console.warn("[Onda] band.json indisponível — mantendo a identificação estática da agenda.", error);
     }

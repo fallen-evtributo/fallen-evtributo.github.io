@@ -59,6 +59,12 @@
   flex-shrink: 0;
 }
 
+/* Garante que o atributo hidden vença o display do reset (logo/fallback). */
+.brand__mark[hidden],
+.brand__img[hidden] {
+  display: none;
+}
+
 /* -----------------------------------------------------------------------
    Navegação
    ----------------------------------------------------------------------- */
@@ -505,9 +511,18 @@
 
 /* Logotipo configurado nos dados (substitui a marca padrão do Core) */
 .brand__img {
-  width: 2rem;
-  height: 2rem;
-  border-radius: var(--radius-sm);
+  /* Logo horizontal: altura fixa, largura proporcional. */
+  width: auto;
+  height: 3rem;
+  max-width: 10rem;
+  object-fit: contain;
+}
+
+/* Com o logo visível, ele já identifica a banda: o nome em texto sai do
+   cabeçalho (o alt do logo mantém o nome para leitores de tela).
+   Sem logo configurado, o nome continua aparecendo como antes. */
+.brand:has(.brand__img:not([hidden])) .brand__name {
+  display: none;
 }
 
 /* -----------------------------------------------------------------------
