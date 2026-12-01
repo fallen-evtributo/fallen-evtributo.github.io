@@ -54,7 +54,8 @@
     display: none !important;
   }
 
-  .hero {
+  .hero,
+  .hero.hero--photo {
     min-height: auto;
     background: none;
     padding-block: 0;
